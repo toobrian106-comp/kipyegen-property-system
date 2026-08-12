@@ -1,0 +1,6 @@
+config/db.php
+.env
+uploads/
+.vscode/
+*.log
+*.tmp
